@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Maia;Pedro;;;
+FN:Pedro V. Maia
+ORG:Kinross Brasil Mineração S/A
+TITLE:Especialista de Tesouraria
+EMAIL;TYPE=WORK:Pedro.Maia@Kinross.com
+TEL;TYPE=WORK,VOICE:+55 31 3263-9756
+TEL;TYPE=CELL:+55 31 97153-9300
+URL:https://www.linkedin.com/in/pedrovmaia/
+ADR;TYPE=WORK:;;;Belo Horizonte, Brasil;;;
+END:VCARD
